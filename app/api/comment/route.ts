@@ -4,7 +4,7 @@ import prisma from "@/prisma/client";
 
 export const revalidate = 0
 
-export async function GET(request: NextRequest, props: { params: Promise<{ id: string }> }) {
+export async function GET(request: NextRequest, props: { params: Promise<{ id?: string }> }) {
   const params = await props.params;
 
   const {
@@ -23,7 +23,7 @@ export async function GET(request: NextRequest, props: { params: Promise<{ id: s
   return NextResponse.json(comment)
 }
 
-export async function POST(request: NextRequest, props: { params: Promise<{ id: string }> }) {
+export async function POST(request: NextRequest) {
   const body = await request.json();
 
   const { userId, postId, message } = body

@@ -17,15 +17,15 @@
     "@prisma/client": "6.2.1",
     "@vercel/analytics": "^1.4.1",
     "@vercel/speed-insights": "^1.1.0",
-    "axios": "^1.7.9",
-    "bcrypt": "^5.1.1",
+    "axios": "^1.21.0",
+    "bcrypt": "^6.0.0",
     "clsx": "^2.1.1",
     "concurrently": "^9.1.2",
     "draft-js": "^0.11.7",
     "draftjs-to-html": "^0.9.1",
     "fast-sort": "^3.4.0",
     "html-to-draftjs": "^1.5.0",
-    "next": "15.2.8",
+    "next": "15.5.31",
     "next-auth": "^4.24.5",
     "partysocket": "1.0.3",
     "react": "^19.1.0",
@@ -47,7 +47,7 @@
     "autoprefixer": "^10.0.1",
     "daisyui": "^5.0.0-beta.2",
     "eslint": "^9.23.0",
-    "eslint-config-next": "^15.2.4",
+    "eslint-config-next": "^15.5.31",
     "partykit": "0.0.111",
     "postcss": "^8.5.3",
     "prisma": "6.2.1",
@@ -56,6 +56,7 @@
   },
   "resolutions": {
     "@types/react": "19.0.8",
-    "@types/react-dom": "19.0.3"
+    "@types/react-dom": "19.0.3",
+    "postcss-selector-parser": "^6.1.6"
   }
 }
